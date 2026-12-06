@@ -1,7 +1,0 @@
-.vs/
-.vercel/
-bin/
-obj/
-*.user
-*.suo
-.publish/
