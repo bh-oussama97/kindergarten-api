@@ -8,7 +8,7 @@ namespace KindergartenApi.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    [Authorize]
+    [AllowAnonymous]
     public class KindergartensController : ControllerBase
     {
         private readonly KindergartenDbContext _context;
