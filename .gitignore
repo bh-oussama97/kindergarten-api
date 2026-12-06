@@ -1,0 +1,10 @@
+.vs/
+.vercel/
+bin/
+obj/
+*.user
+*.suo
+.publish/
+appsettings.json
+appsettings.Development.json
+vercel.json
