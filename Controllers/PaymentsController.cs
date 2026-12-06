@@ -38,10 +38,7 @@ namespace KindergartenApi.Controllers
         public async Task<IActionResult> GetStripeHistory([FromQuery] string? secretKey)
         {
             var stripeSecretKey = _configuration["Stripe:SecretKey"] ?? secretKey;
-            if (string.IsNullOrEmpty(stripeSecretKey))
-            {
-                stripeSecretKey = "sk_test_51UhErF2NMj67YX4OC7zW35YkeQp7Nee8E6IVyVCEO3IqP4WTnll8g8SqIdnO3gi5srdDj5OK2H08RWtcJCkmsdds006IgJpUnf";
-            }
+
 
             try
             {
@@ -120,10 +117,6 @@ namespace KindergartenApi.Controllers
         public async Task<IActionResult> CreateCheckoutSession([FromBody] CheckoutRequest request)
         {
             var stripeSecretKey = _configuration["Stripe:SecretKey"] ?? request.StripeSecretKey;
-            if (string.IsNullOrEmpty(stripeSecretKey))
-            {
-                stripeSecretKey = "sk_test_51UhErF2NMj67YX4OC7zW35YkeQp7Nee8E6IVyVCEO3IqP4WTnll8g8SqIdnO3gi5srdDj5OK2H08RWtcJCkmsdds006IgJpUnf";
-            }
 
             Stripe.StripeConfiguration.ApiKey = stripeSecretKey;
 
